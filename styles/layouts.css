@@ -1,0 +1,45 @@
+/* SupaCode Brand v5 overrides for Slidev */
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400;1,500&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --slidev-fonts-sans: "Inter Tight", system-ui, sans-serif;
+  --slidev-fonts-serif: "Fraunces", "Times New Roman", serif;
+  --slidev-fonts-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-cream: #F4F4F1;
+  --color-ink: #1A1A1A;
+  --color-mute: #6C6A63;
+  --color-coral: #D85A3E;
+  --color-coral-deep: #B84628;
+}
+
+.slidev-layout {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--slidev-fonts-sans);
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  font-family: var(--slidev-fonts-serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+  color: var(--color-ink);
+}
+
+.slidev-layout code {
+  font-family: var(--slidev-fonts-mono);
+}
+
+/* Text utilities scoped to this deck */
+.text-ink { color: var(--color-ink); }
+.text-ink-soft { color: #2E2E2C; }
+.text-mute { color: var(--color-mute); }
+.text-coral { color: var(--color-coral); }
+.text-coral-deep { color: var(--color-coral-deep); }
+.text-paper { color: #FBFAF6; }
+.bg-coral { background-color: var(--color-coral); }
+.border-ink { border-color: var(--color-ink); }
